@@ -1,0 +1,20 @@
+@import url(https://fonts.googleapis.com/css2?family=Lato:wght@100;200;300;400;500;600;800;900&display=swap);
+
+:root{
+    --bac-color-black:black;
+    --text-color-white:white;
+    --nav-bg-color-gray:rgb(37, 37, 37);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color:var(--text-color-white);
+}
+body{
+    background-color: var(--bac-color-black);
+    
+}
+li{
+    cursor: pointer;
+}
